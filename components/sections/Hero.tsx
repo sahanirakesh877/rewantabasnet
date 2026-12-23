@@ -18,6 +18,9 @@ export function Hero() {
                   <HeroCopyAnchor />
                 </div>
                 <div className="hero-enter lg:absolute lg:inset-x-0 lg:top-0">
+                  <p className="mb-4 text-[13px] font-bold tracking-[0.16em] text-cta uppercase sm:text-[14px]">
+                    REWANTA BASNET
+                  </p>
                   <h1 className="tracking-[-0.055em]">
                     <span className="block text-[36px] leading-[1.08] font-semibold text-ink sm:text-[44px] md:text-[52px] lg:text-[58px]">
                       Your next move,
@@ -99,6 +102,7 @@ export function Hero() {
 function HeroCopyAnchor() {
   return (
     <>
+      <p className="mb-4 text-[13px] font-bold tracking-[0.16em] uppercase sm:text-[14px]">REWANTA BASNET</p>
       <p className="tracking-[-0.055em]">
         <span className="block text-[36px] leading-[1.08] font-semibold sm:text-[44px] md:text-[52px] lg:text-[58px]">
           Your next move,
@@ -118,6 +122,9 @@ function HeroCopyAnchor() {
 function HomeLoansCopy() {
   return (
     <>
+      <p className="mb-4 text-[13px] font-bold tracking-[0.16em] text-cta uppercase sm:text-[14px]">
+        REWANTA BASNET
+      </p>
       <h2 className="tracking-[-0.055em]">
         <span className="block text-[36px] leading-[1.08] font-semibold text-ink sm:text-[44px] md:text-[52px] lg:text-[58px]">
           Home loans,
